@@ -6,7 +6,6 @@
     android:orientation="vertical"
     android:background="@color/bg_light">
 
-    <!-- Header Bar -->
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="68dp"
@@ -34,7 +33,6 @@
             android:paddingVertical="4dp" />
     </LinearLayout>
 
-    <!-- ListView for Saved Bills (Month & Final Cost Only) -->
     <ListView
         android:id="@+id/listViewBills"
         android:layout_width="match_parent"
@@ -44,7 +42,6 @@
         android:dividerHeight="8dp"
         android:padding="16dp" />
 
-    <!-- Back Button -->
     <Button
         android:id="@+id/btnBackCalc"
         android:layout_width="match_parent"

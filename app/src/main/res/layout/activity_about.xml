@@ -153,7 +153,7 @@
                     android:id="@+id/btnGithubUrl"
                     android:layout_width="match_parent"
                     android:layout_height="48dp"
-                    android:text="GitHub: github.com/qistina"
+                    android:text="GitHub: github.com/lyfarhah/VoltEst"
                     android:textStyle="bold"
                     android:backgroundTint="@color/primary_blue"
                     android:textColor="@android:color/white" />

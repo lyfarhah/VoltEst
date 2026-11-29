@@ -46,7 +46,6 @@ public class DetailActivity extends AppCompatActivity {
 
         loadBillDetails();
 
-        // Stays on Detail screen after updating so user sees recalculated summary
         btnUpdateBill.setOnClickListener(v -> updateBill());
 
         btnDeleteBill.setOnClickListener(v -> {
@@ -120,7 +119,6 @@ public class DetailActivity extends AppCompatActivity {
                 ", total_charges=" + total + ", rebate=" + rebate +
                 ", final_cost=" + finalCost + " WHERE id=" + billId);
 
-        // Refresh the top summary card immediately so user sees what changed
         loadBillDetails();
         Toast.makeText(getApplicationContext(), "Updated " + month + " (RM " + String.format("%.2f", finalCost) + ")", Toast.LENGTH_LONG).show();
     }

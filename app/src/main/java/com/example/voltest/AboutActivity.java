@@ -17,9 +17,8 @@ public class AboutActivity extends AppCompatActivity {
         Button btnGithubUrl = findViewById(R.id.btnGithubUrl);
         Button btnAboutBack = findViewById(R.id.btnAboutBack);
 
-        // Implicit Intent to open GitHub URL in browser (Lab 2 Slide 4 & Lab 7 Slide 43)
         btnGithubUrl.setOnClickListener(v -> {
-            Intent intent = new Intent(Intent.ACTION_VIEW, Uri.parse("https://github.com/qistina"));
+            Intent intent = new Intent(Intent.ACTION_VIEW, Uri.parse("https://github.com/lyfarhah/VoltEst"));
             startActivity(intent);
         });
 
