@@ -1,0 +1,10 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme (Light Mode enforced for demo video) -->
+    <style name="Base.Theme.VoltEst" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/primary_indigo</item>
+        <item name="colorPrimaryVariant">@color/primary_blue</item>
+        <item name="android:statusBarColor">@color/primary_indigo</item>
+    </style>
+
+    <style name="Theme.VoltEst" parent="Base.Theme.VoltEst" />
+</resources>

@@ -1,0 +1,365 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/bg_light">
+
+    <!-- Header Bar -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="64dp"
+        android:background="@color/primary_indigo"
+        android:gravity="center_vertical"
+        android:paddingHorizontal="20dp">
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="VoltEst"
+            android:textColor="@android:color/white"
+            android:textSize="22sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Calculator"
+            android:textColor="@android:color/white"
+            android:textSize="13sp"
+            android:background="@color/primary_blue"
+            android:paddingHorizontal="12dp"
+            android:paddingVertical="4dp" />
+    </LinearLayout>
+
+    <!-- Scrollable Calculator Content -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:padding="16dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <!-- Input Card -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:background="@color/card_white"
+                android:padding="16dp"
+                android:elevation="2dp">
+
+                <!-- 1-Tap Month Selector (48dp Fitts's Law Touch Targets) -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:layout_marginBottom="8dp">
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text="Billing Month"
+                        android:textStyle="bold"
+                        android:textColor="@color/text_dark" />
+                    <TextView
+                        android:id="@+id/tvSelectedMonthLabel"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="November (Current)"
+                        android:textSize="12sp"
+                        android:textStyle="bold"
+                        android:textColor="@color/primary_indigo" />
+                </LinearLayout>
+
+                <!-- Row 1: Jan - Apr -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+                    <Button android:id="@+id/btnJan" style="?android:attr/buttonBarButtonStyle" android:layout_width="0dp" android:layout_height="48dp" android:layout_weight="1" android:layout_margin="3dp" android:padding="0dp" android:text="Jan" android:textSize="13sp" android:textStyle="bold" />
+                    <Button android:id="@+id/btnFeb" style="?android:attr/buttonBarButtonStyle" android:layout_width="0dp" android:layout_height="48dp" android:layout_weight="1" android:layout_margin="3dp" android:padding="0dp" android:text="Feb" android:textSize="13sp" android:textStyle="bold" />
+                    <Button android:id="@+id/btnMar" style="?android:attr/buttonBarButtonStyle" android:layout_width="0dp" android:layout_height="48dp" android:layout_weight="1" android:layout_margin="3dp" android:padding="0dp" android:text="Mar" android:textSize="13sp" android:textStyle="bold" />
+                    <Button android:id="@+id/btnApr" style="?android:attr/buttonBarButtonStyle" android:layout_width="0dp" android:layout_height="48dp" android:layout_weight="1" android:layout_margin="3dp" android:padding="0dp" android:text="Apr" android:textSize="13sp" android:textStyle="bold" />
+                </LinearLayout>
+
+                <!-- Row 2: May - Aug -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+                    <Button android:id="@+id/btnMay" style="?android:attr/buttonBarButtonStyle" android:layout_width="0dp" android:layout_height="48dp" android:layout_weight="1" android:layout_margin="3dp" android:padding="0dp" android:text="May" android:textSize="13sp" android:textStyle="bold" />
+                    <Button android:id="@+id/btnJun" style="?android:attr/buttonBarButtonStyle" android:layout_width="0dp" android:layout_height="48dp" android:layout_weight="1" android:layout_margin="3dp" android:padding="0dp" android:text="Jun" android:textSize="13sp" android:textStyle="bold" />
+                    <Button android:id="@+id/btnJul" style="?android:attr/buttonBarButtonStyle" android:layout_width="0dp" android:layout_height="48dp" android:layout_weight="1" android:layout_margin="3dp" android:padding="0dp" android:text="Jul" android:textSize="13sp" android:textStyle="bold" />
+                    <Button android:id="@+id/btnAug" style="?android:attr/buttonBarButtonStyle" android:layout_width="0dp" android:layout_height="48dp" android:layout_weight="1" android:layout_margin="3dp" android:padding="0dp" android:text="Aug" android:textSize="13sp" android:textStyle="bold" />
+                </LinearLayout>
+
+                <!-- Row 3: Sep - Dec -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:layout_marginBottom="16dp">
+                    <Button android:id="@+id/btnSep" style="?android:attr/buttonBarButtonStyle" android:layout_width="0dp" android:layout_height="48dp" android:layout_weight="1" android:layout_margin="3dp" android:padding="0dp" android:text="Sep" android:textSize="13sp" android:textStyle="bold" />
+                    <Button android:id="@+id/btnOct" style="?android:attr/buttonBarButtonStyle" android:layout_width="0dp" android:layout_height="48dp" android:layout_weight="1" android:layout_margin="3dp" android:padding="0dp" android:text="Oct" android:textSize="13sp" android:textStyle="bold" />
+                    <Button android:id="@+id/btnNov" style="?android:attr/buttonBarButtonStyle" android:layout_width="0dp" android:layout_height="48dp" android:layout_weight="1" android:layout_margin="3dp" android:padding="0dp" android:text="Nov" android:textSize="13sp" android:textStyle="bold" />
+                    <Button android:id="@+id/btnDec" style="?android:attr/buttonBarButtonStyle" android:layout_width="0dp" android:layout_height="48dp" android:layout_weight="1" android:layout_margin="3dp" android:padding="0dp" android:text="Dec" android:textSize="13sp" android:textStyle="bold" />
+                </LinearLayout>
+
+                <!-- Electricity Used Header -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text="Electricity Used (kWh)"
+                        android:textStyle="bold"
+                        android:textColor="@color/text_dark" />
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="1–1000 kWh"
+                        android:textSize="12sp"
+                        android:textColor="@color/text_muted" />
+                </LinearLayout>
+
+                <!-- 1-Tap Preset Unit Buttons -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:layout_marginTop="8dp">
+                    <Button android:id="@+id/btnPreset100" style="?android:attr/buttonBarButtonStyle" android:layout_width="0dp" android:layout_height="48dp" android:layout_weight="1" android:layout_margin="3dp" android:padding="0dp" android:backgroundTint="@color/tint_bg" android:text="100" android:textColor="@color/primary_indigo" android:textSize="13sp" android:textStyle="bold" />
+                    <Button android:id="@+id/btnPreset150" style="?android:attr/buttonBarButtonStyle" android:layout_width="0dp" android:layout_height="48dp" android:layout_weight="1" android:layout_margin="3dp" android:padding="0dp" android:backgroundTint="@color/tint_bg" android:text="150" android:textColor="@color/primary_indigo" android:textSize="13sp" android:textStyle="bold" />
+                    <Button android:id="@+id/btnPreset200" style="?android:attr/buttonBarButtonStyle" android:layout_width="0dp" android:layout_height="48dp" android:layout_weight="1" android:layout_margin="3dp" android:padding="0dp" android:backgroundTint="@color/tint_bg" android:text="200" android:textColor="@color/primary_indigo" android:textSize="13sp" android:textStyle="bold" />
+                    <Button android:id="@+id/btnPreset250" style="?android:attr/buttonBarButtonStyle" android:layout_width="0dp" android:layout_height="48dp" android:layout_weight="1" android:layout_margin="3dp" android:padding="0dp" android:backgroundTint="@color/tint_bg" android:text="250" android:textColor="@color/primary_indigo" android:textSize="13sp" android:textStyle="bold" />
+                    <Button android:id="@+id/btnPreset300" style="?android:attr/buttonBarButtonStyle" android:layout_width="0dp" android:layout_height="48dp" android:layout_weight="1" android:layout_margin="3dp" android:padding="0dp" android:backgroundTint="@color/tint_bg" android:text="300" android:textColor="@color/primary_indigo" android:textSize="13sp" android:textStyle="bold" />
+                </LinearLayout>
+
+                <EditText
+                    android:id="@+id/etKwh"
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp"
+                    android:layout_marginTop="6dp"
+                    android:layout_marginBottom="12dp"
+                    android:hint="Select a preset or enter custom kWh"
+                    android:inputType="numberDecimal"
+                    android:paddingHorizontal="12dp" />
+
+                <!-- Auto Rebate Tier with Green / Amber / Red Indicator -->
+                <LinearLayout
+                    android:id="@+id/layoutRebateIndicator"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical"
+                    android:background="@color/tint_bg"
+                    android:padding="12dp">
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text="Auto Rebate"
+                        android:textSize="12sp"
+                        android:textStyle="bold"
+                        android:textColor="@color/text_dark" />
+                    <TextView
+                        android:id="@+id/tvAutoRebateBadge"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Enter kWh to see tier"
+                        android:textSize="12sp"
+                        android:textStyle="bold"
+                        android:textColor="@color/primary_indigo" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- Calculate Button -->
+            <Button
+                android:id="@+id/btnCalculate"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:layout_marginTop="14dp"
+                android:text="Calculate"
+                android:textSize="15sp"
+                android:textStyle="bold"
+                android:backgroundTint="@color/primary_indigo"
+                android:textColor="@android:color/white" />
+
+            <!-- Same-Page Result Card -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:background="@color/tint_bg"
+                android:padding="18dp"
+                android:layout_marginTop="14dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text="Total Charges"
+                        android:textColor="@color/text_muted" />
+                    <TextView
+                        android:id="@+id/tvTotalCharges"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="RM 0.00"
+                        android:textStyle="bold"
+                        android:textColor="@color/text_dark" />
+                </LinearLayout>
+
+                <TextView
+                    android:id="@+id/tvRateBreakdown"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="6dp"
+                    android:text="Select units and tap Calculate."
+                    android:textSize="12sp"
+                    android:textColor="@color/text_muted" />
+
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"
+                    android:background="@color/tint_border"
+                    android:layout_marginVertical="12dp" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Final Cost After Auto Rebate"
+                    android:textSize="12sp"
+                    android:textColor="@color/text_muted" />
+
+                <TextView
+                    android:id="@+id/tvFinalCost"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="RM 0.00"
+                    android:textSize="30sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/primary_indigo"
+                    android:layout_marginBottom="12dp" />
+
+                <Button
+                    android:id="@+id/btnSave"
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp"
+                    android:text="Save to History"
+                    android:textStyle="bold"
+                    android:backgroundTint="@color/primary_blue"
+                    android:textColor="@android:color/white" />
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+
+    <!-- Bottom Navigation Bar (Standard Lab 1-2 LinearLayout + ImageView + TextView) -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="72dp"
+        android:orientation="horizontal"
+        android:background="@color/card_white"
+        android:elevation="8dp"
+        android:paddingVertical="8dp"
+        android:paddingHorizontal="12dp">
+
+        <!-- Calculator Tab (Active) -->
+        <LinearLayout
+            android:id="@+id/btnNavCalc"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:background="@color/tint_bg">
+
+            <ImageView
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:src="@drawable/calculator"
+                app:tint="@color/primary_indigo"
+                android:contentDescription="Calculator" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="2dp"
+                android:text="Calculator"
+                android:textSize="12sp"
+                android:textStyle="bold"
+                android:textColor="@color/primary_indigo" />
+        </LinearLayout>
+
+        <!-- History Tab -->
+        <LinearLayout
+            android:id="@+id/btnHistory"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:layout_marginHorizontal="8dp"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:clickable="true"
+            android:focusable="true">
+
+            <ImageView
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:src="@drawable/history"
+                app:tint="@color/text_muted"
+                android:contentDescription="History" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="2dp"
+                android:text="History"
+                android:textSize="12sp"
+                android:textStyle="bold"
+                android:textColor="@color/text_muted" />
+        </LinearLayout>
+
+        <!-- About Tab -->
+        <LinearLayout
+            android:id="@+id/btnAbout"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:clickable="true"
+            android:focusable="true">
+
+            <ImageView
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:src="@drawable/about"
+                app:tint="@color/text_muted"
+                android:contentDescription="About" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="2dp"
+                android:text="About"
+                android:textSize="12sp"
+                android:textStyle="bold"
+                android:textColor="@color/text_muted" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>
